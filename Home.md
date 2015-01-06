@@ -12,4 +12,4 @@
 
 * 18:30 - 20:00: disponível, colocar número de grupo e dos alunos
 * 20:00 - 21:30: disponível, colocar número de grupo e dos alunos
-* 21:30 - 23:00: disponível, colocar número de grupo e dos alunos
+* 21:30 - 23:00: Grupo 13, 33364 & 37426
