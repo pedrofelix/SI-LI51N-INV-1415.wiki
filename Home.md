@@ -5,11 +5,11 @@
 ### 3ª-feira, dia 13 de Janeiro ###
 
 * 18:30 - 20:00: Grupo 5, 37317
-* 20:00 - 21:30: Grupo 1, 36232 
+* 20:00 - 21:30: disponível, colocar número de grupo e dos alunos 
 * 21:30 - 23:00: Grupo 7, 37539
 
 ### 6ª-feira, dia 16 de Janeiro ###
 
-* 18:30 - 20:00: disponível, colocar número de grupo e dos alunos
+* 18:30 - 20:00: Grupo 1, 36232
 * 20:00 - 21:30: Grupo 16, 30569
 * 21:30 - 23:00: Grupo 13, 33364 & 37426
